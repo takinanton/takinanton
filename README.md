@@ -1,18 +1,25 @@
 # hey im anton 👋
 
-📈 trader and investor for 20+ years<br>
-🌊 elliott waves and andrews pitchfork are my thing<br>
-🚀 into ipo pre ipo ico and token sales
+🐍 python 🦀 rust 🐹 go 🟦 typescript<br>
+⚙️ i build trading infra for crypto: exchange api clients backtesters on-chain data<br>
+🐛 i hunt bugs in open source crypto libs and send the fix upstream
 
-### 🛠 what i do here
+### 🛠 what im doing lately
 
-i trade crypto and write my own tools for it<br>
-when a lib gets an exchange api wrong i fix it and send it back<br>
-got stuff merged in **reth** **defillama** **ccxt** **solana-py** **vectorbt** **meshjs** and a bunch more
+📬 100+ pull requests to crypto projects and 40+ already merged<br>
+🦀 **reth** **hypersdk** in rust<br>
+🐹 **go-hyperliquid** in go<br>
+🟦 **defillama adapters** **meshjs** in typescript<br>
+🐍 **ccxt** **solana-py** **vectorbt** **bt** **pybroker** **bip_utils** in python
 
-### 📦 projects
+### 📦 my stuff
 
-🔍 [exchange-api-checks](https://github.com/takinanton/exchange-api-checks) small scripts that ask live exchange apis what they really return
+🔍 [exchange-api-checks](https://github.com/takinanton/exchange-api-checks) small scripts that ask live exchange apis what they really return. found silent bugs in dydx hyperliquid aster and extended clients
+
+### 🧠 off the keyboard
+
+📈 trader for 20+ years so i know what a broken order book looks like<br>
+🌊 elliott waves and andrews pitchfork
 
 ### 💬 say hi
 
