@@ -1,7 +1,7 @@
 # hey im anton 👋
 
 🐍 python 🦀 rust 🐹 go 🟦 typescript<br>
-⚙️ i build trading infra for crypto: exchange api clients backtesters on-chain data<br>
+⚙️ i build crypto trading infra like exchange api clients backtesters and onchain data tools<br>
 🐛 i hunt bugs in open source crypto libs and send the fix upstream
 
 ### 🛠 what im doing lately
