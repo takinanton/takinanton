@@ -1,5 +1,19 @@
-Python and Rust. Backtesting and tooling for perpetual futures exchanges.
+# hey im anton 👋
 
-- [exchange-api-checks](https://github.com/takinanton/exchange-api-checks) are small scripts that ask live exchange APIs what they really return.
+📈 trader and investor for 20+ years
+🌊 elliott waves and andrews pitchfork are my thing
+🚀 into ipo pre ipo ico and token sales
 
-When a client library gets an exchange API wrong I send the fix upstream. So far ccxt, Hummingbot, dYdX, Injective, Lighter, Paradex, web3.py and a few more.
+### 🛠 what i do here
+
+i trade crypto and write my own tools for it
+when a lib gets an exchange api wrong i fix it and send it back
+got stuff merged in **reth** **defillama** **ccxt** **solana-py** **vectorbt** **meshjs** and a bunch more
+
+### 📦 projects
+
+🔍 [exchange-api-checks](https://github.com/takinanton/exchange-api-checks) small scripts that ask live exchange apis what they really return
+
+### 💬 say hi
+
+[x.com/AntonKuzne28411](https://x.com/AntonKuzne28411)
